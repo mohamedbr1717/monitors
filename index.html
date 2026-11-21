@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MENA Data Monitors — Tenders, Jobs, Real Estate & Store Prices | Mohamed Bourim</title>
+<meta name="description" content="12 Apify monitors for Saudi Arabia, Qatar, Bahrain and Morocco: government tenders, job boards, real-estate portals and Salla/Zid store prices. Pay only for new or changed records.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+         background: #0d1117; color: #e6edf3; line-height: 1.55; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 40px 20px 64px; }
+  header { text-align: center; margin-bottom: 8px; }
+  h1 { font-size: 2rem; margin: 0 0 8px; }
+  .tagline { color: #9fb0c3; font-size: 1.05rem; margin: 0 auto 6px; max-width: 720px; }
+  .tagline-ar { color: #9fb0c3; font-size: 1rem; direction: rtl; margin: 0 0 18px; }
+  .badges { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 10px; }
+  .badge { border: 1px solid #2b3648; background: #131a24; color: #c9d6e8;
+           border-radius: 999px; padding: 4px 12px; font-size: .85rem; }
+  h2 { font-size: 1.25rem; margin: 38px 0 4px; }
+  .group-sub { color: #9fb0c3; margin: 0 0 14px; font-size: .95rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+  .card { background: #131a24; border: 1px solid #2b3648; border-radius: 12px;
+          padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; }
+  .card h3 { margin: 0; font-size: 1.02rem; }
+  .card h3 a { color: #e6edf3; text-decoration: none; }
+  .card h3 a:hover { text-decoration: underline; }
+  .card p { margin: 0; color: #b7c4d6; font-size: .92rem; flex: 1; }
+  .meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .price { color: #7ee2a8; font-size: .85rem; font-weight: 600; }
+  .open { color: #58a6ff; text-decoration: none; font-size: .9rem; font-weight: 600; white-space: nowrap; }
+  .open:hover { text-decoration: underline; }
+  footer { margin-top: 48px; text-align: center; color: #9fb0c3; font-size: .92rem; }
+  footer a { color: #58a6ff; text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>MENA Data Monitors</h1>
+    <p class="tagline">Twelve monitors on Apify that watch the Gulf &amp; Morocco's tenders, job boards, real-estate portals and online stores — and send you <strong>only what is new or changed</strong>. No bulk dumps, no paying twice for the same record.</p>
+    <p class="tagline-ar">١٢ مراقبًا للمناقصات والوظائف والعقارات وأسعار المتاجر في السعودية وقطر والبحرين والمغرب — تدفع فقط مقابل الجديد والمتغيّر.</p>
+    <div class="badges">
+      <span class="badge">4 countries</span>
+      <span class="badge">12 monitors</span>
+      <span class="badge">Pay per event</span>
+      <span class="badge">$0.05 / run + $0.02 / record</span>
+    </div>
+  </header>
+
+  <h2>🏛️ Government tenders &amp; procurement</h2>
+  <p class="group-sub">New tenders and contract awards from the official portals — with buyers, values, bonds and deadlines.</p>
+  <div class="grid">
+    <div class="card">
+      <h3><a href="https://apify.com/mohamedbr/my-actor-5">Etimad Saudi Tenders Monitor</a></h3>
+      <p>New government tenders from Saudi Arabia's Etimad platform — buyer, category, value and submission deadline.</p>
+      <div class="meta"><span class="price">$0.05 + $0.02/record</span><a class="open" href="https://apify.com/mohamedbr/my-actor-5">Open on Apify →</a></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://apify.com/mohamedbr/my-actor-7">Qatar Monaqasat Tenders Monitor</a></h3>
+      <p>New tenders from Qatar's Monaqasat portal — buyer, bond, document fees and closing date.</p>
+      <div class="meta"><span class="price">$0.05 + $0.02/record</span><a class="open" href="https://apify.com/mohamedbr/my-actor-7">Open on Apify →</a></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://apify.com/mohamedbr/my-actor-9">Bahrain Tender Board Monitor</a></h3>
+      <p>New tenders from the Bahrain Tender Board — initial bond, fees, contract duration and closing/opening dates.</p>
+      <div class="meta"><span class="price">$0.05 + $0.02/record</span><a class="open" href="https://apify.com/mohamedbr/my-actor-9">Open on Apify →</a></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://apify.com/mohamedbr/my-actor-8">Morocco Procurement Awards Monitor</a></h3>
+      <p>New public-procurement contract awards in Morocco — the winning company, the awarded amount TTC and the buyer.</p>
+      <div class="meta"><span class="price">$0.05 + $0.02/record</span><a class="open" href="https://apify.com/mohamedbr/my-actor-8">Open on Apify →</a></div>
+    </div>
+  </div>
+
+  <h2>💼 Jobs</h2>
+  <p class="group-sub">New vacancies from the region's biggest job platforms — employers, cities and deadlines.</p>
+  <div class="grid">
+    <div class="card">
+      <h3><a href="https://apify.com/mohamedbr/my-actor-12">Saudi Jadarat Jobs Monitor</a></h3>
+      <p>New job vacancies from Saudi Arabia's Jadarat platform — employer, title, city and application deadline.</p>
+      <div class="meta"><span class="price">$0.05 + $0.02/record</span><a class="open" href="https://apify.com/mohamedbr/my-actor-12">Open on Apify →</a></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://apify.com/mohamedbr/my-actor-11">Morocco Rekrute Jobs Monitor</a></h3>
+      <p>New job offers from Rekrute.com — company, role, city, contract type and skills.</p>
+      <div class="meta"><span class="price">$0.05 + $0.02/record</span><a class="open" href="https://apify.com/mohamedbr/my-actor-11">Open on Apify →</a></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://apify.com/mohamedbr/my-actor">Morocco Emploi.ma Jobs Monitor</a></h3>
+      <p>New job offers from Emploi.ma, Morocco's largest job board — company, role, city and contract type.</p>
+      <div class="meta"><span class="price">$0.05 + $0.02/record</span><a class="open" href="https://apify.com/mohamedbr/my-actor">Open on Apify →</a></div>
+    </div>
+  </div>
+
+  <h2>🏠 Real estate</h2>
+  <p class="group-sub">New property listings from the leading portals — prices, areas and locations.</p>
+  <div class="grid">
+    <div class="card">
+      <h3><a href="https://apify.com/mohamedbr/my-actor-1">Morocco Mubawab Real Estate Monitor</a></h3>
+      <p>New property listings from Mubawab — price, area, rooms, city and district.</p>
+      <div class="meta"><span class="price">$0.05 + $0.02/record</span><a class="open" href="https://apify.com/mohamedbr/my-actor-1">Open on Apify →</a></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://apify.com/mohamedbr/my-actor-3">Qatar Property Finder Real Estate Monitor</a></h3>
+      <p>New listings from Property Finder Qatar — price, area, bedrooms, location and agent.</p>
+      <div class="meta"><span class="price">$0.05 + $0.02/record</span><a class="open" href="https://apify.com/mohamedbr/my-actor-3">Open on Apify →</a></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://apify.com/mohamedbr/my-actor-4">Bahrain Property Finder Real Estate Monitor</a></h3>
+      <p>New listings from Property Finder Bahrain — price, area, bedrooms, location and agent.</p>
+      <div class="meta"><span class="price">$0.05 + $0.02/record</span><a class="open" href="https://apify.com/mohamedbr/my-actor-4">Open on Apify →</a></div>
+    </div>
+  </div>
+
+  <h2>🛒 Store prices — Saudi e-commerce</h2>
+  <p class="group-sub">Competitor price watching for Salla and Zid stores: new products, price drops and rises, sales starting and ending — each change labelled, with previous prices.</p>
+  <div class="grid">
+    <div class="card">
+      <h3><a href="https://apify.com/mohamedbr/my-actor-6">Salla Store Price Monitor</a></h3>
+      <p>Watch any Salla store (60,000+ Saudi stores). In monitor mode you pay only for changes — a quiet day costs just the run.</p>
+      <div class="meta"><span class="price">$0.05 + $0.02/record</span><a class="open" href="https://apify.com/mohamedbr/my-actor-6">Open on Apify →</a></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://apify.com/mohamedbr/my-actor-10">Zid Store Price Monitor</a></h3>
+      <p>Watch any Zid store (12,000+ Saudi merchants). New products, price moves and sales — labelled, with previous prices.</p>
+      <div class="meta"><span class="price">$0.05 + $0.02/record</span><a class="open" href="https://apify.com/mohamedbr/my-actor-10">Open on Apify →</a></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Built and maintained by <strong>Mohamed Bourim</strong> · All monitors run on <a href="https://apify.com/mohamedbr">Apify</a> — scheduling, API access and datasets included.</p>
+    <p>Need a monitor for another portal or market? Reach me through my <a href="https://apify.com/mohamedbr">Apify profile</a>.</p>
+  </footer>
+</div>
+</body>
+</html>
